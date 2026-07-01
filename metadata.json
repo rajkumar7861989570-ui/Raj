@@ -1,0 +1,8 @@
+{
+  "name": "YouTube helping tools",
+  "description": "यह टूल्स की मदद से हम यूट्यूब चैनल गो कर सकते हैं इसकी मदद से हम न्यू यूट्यूब चैनल को कामयाबी से आगे बढ़ा सकते हैं इस यूट्यूब हेल्पिंग टूल से आपकी बहुत मदद होगी",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
